@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "topic": "topography",
+  "items": [
+    {
+      "id": "ams-no40-11",
+      "source_id": "ut-ams",
+      "region": "Свердловская область и соседние территории",
+      "title": "Красноуфимск (Krasnoufimsk). Топографический лист NO 40-11",
+      "sheet": "NO 40-11",
+      "kind": "topographic_map",
+      "scale_denominator": 250000,
+      "url": "https://maps.lib.utexas.edu/maps/ams/eastern_europe/txu-oclc-6519747-no40-11.jpg",
+      "access": "file",
+      "media_type": "image/jpeg",
+      "verification": "signature",
+      "note": "Скан листа. Пространственная привязка не проверена."
+    }
+  ]
+}

@@ -19,6 +19,13 @@
       "title": "Историческая аэросъемка",
       "path": "../historical-aerial/index.json",
       "count": 1
+    },
+    {
+      "id": "topography",
+      "title": "Топографические карты",
+      "path": "../topography/index.json",
+      "count": 1
     }
-  ]
+  ],
+  "references": "references.json"
 }

@@ -121,6 +121,31 @@
       "region": "Сталинград",
       "url": "https://stalingrad1942-1943.ru/photomap",
       "description": "Архивные фотографии привязаны к местности с помощью аэроснимков."
+    },
+    {
+      "id": "ut-ams",
+      "topic": "topography",
+      "name": "University of Texas Libraries",
+      "region": "Восточная Европа и Урал",
+      "url": "https://maps.lib.utexas.edu/maps/ams/eastern_europe/",
+      "description": "Топографические листы AMS масштаба 1:250 000."
+    },
+    {
+      "id": "rfgf",
+      "topic": "geology",
+      "name": "Сервис доступа к электронной информации системы Росгеолфонда",
+      "region": "Россия",
+      "url": "https://reports.geologyscience.ru/reports_full_list.php?npage=972",
+      "description": "Список отчетов. Для поиска записи используйте номер и год."
+    },
+    {
+      "id": "gadm",
+      "topic": "boundaries",
+      "name": "GADM",
+      "region": "Мир",
+      "url": "https://gadm.org/",
+      "license_url": "https://gadm.org/license.html",
+      "description": "Административные границы. Для распространения или коммерческого использования необходимо предварительное разрешение."
     }
   ]
 }

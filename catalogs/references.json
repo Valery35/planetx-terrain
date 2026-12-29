@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "rfgf-100341-1967",
+      "source_id": "rfgf",
+      "topic": "geology",
+      "title": "Гидрогеологическая карта СССР. Лист О-40-XXXIV (Красноуфимск). Предварительный отчет по результатам работ 1966–1967 гг.",
+      "region": "Свердловская область",
+      "kind": "report",
+      "author": "Беляев Г. Н.",
+      "year": 1967,
+      "report_number": "100341",
+      "sheet": "О-40-XXXIV",
+      "scale_denominator": 200000,
+      "access": "record",
+      "verification": "listing",
+      "url": "https://reports.geologyscience.ru/reports_full_list.php?npage=972",
+      "note": "Найти 100341 на странице списка. Доступность файла отчета не подтверждена."
+    },
+    {
+      "id": "gadm-boundaries",
+      "source_id": "gadm",
+      "topic": "boundaries",
+      "title": "GADM. Административные границы",
+      "region": "Мир",
+      "kind": "administrative_boundaries",
+      "access": "provider",
+      "verification": "license",
+      "url": "https://gadm.org/",
+      "license_url": "https://gadm.org/license.html",
+      "note": "Переход к поставщику. Разрешение на распространение не предоставлено в рамках каталога."
+    }
+  ]
+}
