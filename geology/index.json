@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "topic": "geology",
+  "items": [
+    {
+      "id": "perm-gs-200",
+      "source_id": "tf-perm",
+      "region": "Пермский край",
+      "title": "Картограмма изученности территории Пермского края геологосъемочными работами масштаба 1:200 000 (ГС-200)",
+      "kind": "survey_coverage",
+      "url": "https://www.tfipfo.ru/data/resurs/perm/perm_gs_200.pdf",
+      "media_type": "application/pdf",
+      "verification": "signature",
+      "scale_denominator": 200000
+    },
+    {
+      "id": "kizel-hydro",
+      "source_id": "hge-ural",
+      "region": "Пермский край",
+      "title": "Гидрогеологическая схема Кизеловского каменноугольного бассейна",
+      "kind": "hydrogeology",
+      "url": "https://hgepro.ru/mapgis/subekt/scheme/t14/p0452_0001.pdf",
+      "media_type": "application/pdf",
+      "verification": "signature"
+    },
+    {
+      "id": "bash-pre-quaternary",
+      "source_id": "hge-bash",
+      "region": "Башкортостан",
+      "title": "Геологическая карта дочетвертичных образований. Республика Башкортостан.",
+      "kind": "geological_map",
+      "url": "https://hgepro.ru/mapgis/subekt/baskiriya/12_geol_k_bach.pdf",
+      "media_type": "application/pdf",
+      "verification": "signature"
+    },
+    {
+      "id": "komi-engineering",
+      "source_id": "hge-komi",
+      "region": "Коми и соседние регионы",
+      "title": "Схематическая инженерно-геологическая карта Коми АССР и Ненецкого национального округа Архангельской области. Масштаб 1:2 500 000.",
+      "kind": "engineering_geology",
+      "url": "https://hgepro.ru/mapgis/subekt/komi/inzgeo.pdf",
+      "media_type": "application/pdf",
+      "verification": "signature",
+      "scale_denominator": 2500000
+    },
+    {
+      "id": "udm-gs-50",
+      "source_id": "tf-udm",
+      "region": "Удмуртия",
+      "title": "Картограмма изученности территории Удмуртской Республики геологическими съемками масштаба 1:50 000",
+      "kind": "survey_coverage",
+      "url": "https://www.tfipfo.ru/data/resurs/udm/udm_gs_50.pdf",
+      "media_type": "application/pdf",
+      "verification": "signature",
+      "scale_denominator": 50000
+    }
+  ]
+}

@@ -6,6 +6,11 @@
 неба. Модуль и Lite читают их по адресу
 `https://raw.githubusercontent.com/Valery35/planetx-terrain/main/<путь>`.
 
+[Региональные каталоги России](catalogs/README.md) включают геологические карты,
+лесоустроительные документы и историческую аэросъемку.
+[Начальный индекс](catalogs/index.json) и [справочник источников](catalogs/sources.json)
+содержат метаданные и ссылки на сайты владельцев.
+
 Высоты Марса и Луны отсюда убраны 25 октября 2026 года. Теперь они
 подробнее, уровни 0-7, в хранилище
 [planetx-bodies-terrain](https://github.com/Valery35/planetx-bodies-terrain),

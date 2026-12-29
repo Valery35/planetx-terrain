@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "topic": "forestry",
+  "items": [
+    {
+      "id": "krasnoufimsk-962",
+      "source_id": "gov66",
+      "region": "Свердловская область",
+      "title": "Красноуфимское лесничество. Изменения в регламенте, приказ 962 от 09.10.2018",
+      "kind": "regulation_amendment",
+      "url": "https://www.pravo.gov66.ru/media/pravo/%D1%80_962_%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%83%D1%84%D0%B8%D0%BC%D1%81%D0%BA%D0%BE%D0%B5_%D0%BB%D0%B5%D1%81%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE.pdf",
+      "media_type": "application/pdf",
+      "verification": "signature",
+      "document_date": "2018-10-09",
+      "note": "Архивное изменение регламента. Актуальность не проверялась."
+    },
+    {
+      "id": "balashov-plan",
+      "source_id": "lipetsk",
+      "region": "Липецкая область",
+      "title": "План лесонасаждений Балашовского уч. лес-ва Грязинского лес-ва",
+      "kind": "forest_plan",
+      "url": "https://leslipetsk.ru/wp-content/uploads/2019/04/%D0%9F%D0%BB%D0%B0%D0%BD-%D0%BB%D0%B5%D1%81%D0%BE%D0%BD%D0%B0%D1%81%D0%B0%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B9-%D0%91%D0%B0%D0%BB%D0%B0%D1%88%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE-%D1%83%D1%87.-%D0%BB%D0%B5%D1%81-%D0%B2%D0%B0-%D0%93%D1%80%D1%8F%D0%B7%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE-%D0%BB%D0%B5%D1%81-%D0%B2%D0%B0.pdf",
+      "media_type": "application/pdf",
+      "verification": "visual"
+    }
+  ]
+}

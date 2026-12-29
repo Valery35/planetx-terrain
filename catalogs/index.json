@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "sources": "sources.json",
+  "collections": [
+    {
+      "id": "geology",
+      "title": "Геология и гидрогеология",
+      "path": "../geology/index.json",
+      "count": 5
+    },
+    {
+      "id": "forestry",
+      "title": "Лесоустройство",
+      "path": "../forestry/index.json",
+      "count": 2
+    },
+    {
+      "id": "historical-aerial",
+      "title": "Историческая аэросъемка",
+      "path": "../historical-aerial/index.json",
+      "count": 1
+    }
+  ]
+}

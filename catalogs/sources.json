@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "hge-komi",
+      "topic": "geology",
+      "name": "HGEpro",
+      "region": "Коми и Ненецкий округ",
+      "url": "https://hgepro.ru/mapgis/subekt/komi/komi.html",
+      "description": "32 PDF. Есть инженерно-геологическая карта 1:2 500 000."
+    },
+    {
+      "id": "tf-udm",
+      "topic": "geology",
+      "name": "ТФГИ по ПФО",
+      "region": "Удмуртия",
+      "url": "https://www.tfipfo.ru/index.php/online/inf-resur/geologicheskaya-iz/udm-izuch",
+      "description": "7 картограмм. По листу 1:50 000 можно определить районы съемки."
+    },
+    {
+      "id": "tf-pfo",
+      "topic": "geology",
+      "name": "ТФГИ по ПФО",
+      "region": "Приволжье",
+      "url": "https://www.tfipfo.ru/index.php/online/inf-resur/geologicheskaya-iz",
+      "description": "14 региональных разделов на интерактивной схеме."
+    },
+    {
+      "id": "hge-ural",
+      "topic": "geology",
+      "name": "HGEpro",
+      "region": "Урал",
+      "url": "https://hgepro.ru/mapgis/subekt/ebg/ebg.html",
+      "description": "69 PDF. В подборке есть схема Кизеловского бассейна."
+    },
+    {
+      "id": "hge-bash",
+      "topic": "geology",
+      "name": "HGEpro",
+      "region": "Башкортостан",
+      "url": "https://hgepro.ru/mapgis/subekt/baskiriya/baskiriya.html",
+      "description": "38 PDF. Есть карта дочетвертичных образований."
+    },
+    {
+      "id": "tf-perm",
+      "topic": "geology",
+      "name": "ТФГИ по ПФО",
+      "region": "Пермский край",
+      "url": "https://www.tfipfo.ru/index.php/online/inf-resur/geologicheskaya-iz/permskij-krai",
+      "description": "16 картограмм изученности. Полезны для поиска отчетов о съемке."
+    },
+    {
+      "id": "krasn",
+      "topic": "geology",
+      "name": "ИВМ СО РАН",
+      "region": "Красноярский промышленный узел",
+      "url": "https://gis.krasn.ru/blog/catalog?call=search&resourceId=9347666f-860b-cc03-d16e-2fadb37185e9",
+      "description": "11 карточек гидрогеологических слоев."
+    },
+    {
+      "id": "prim",
+      "topic": "geology",
+      "name": "Сихотэ-Алинь",
+      "region": "Приморье",
+      "url": "https://sihote-alin.ru/external/index.html",
+      "description": "3 перехода к внешним ресурсам, включая Геокнигу."
+    },
+    {
+      "id": "bryansk",
+      "topic": "forestry",
+      "name": "Управление лесами",
+      "region": "Брянская область",
+      "url": "https://www.bryanskleshoz.ru/lesohozyaystvennye-reglamenty/",
+      "description": "18 ссылок на картографические приложения к регламентам."
+    },
+    {
+      "id": "lipetsk",
+      "topic": "forestry",
+      "name": "Минлесхоз",
+      "region": "Липецкая область",
+      "url": "https://leslipetsk.ru/?page_id=8095",
+      "description": "39 планов лесонасаждений в PDF. Хороший пример для ручной привязки."
+    },
+    {
+      "id": "gov66",
+      "topic": "forestry",
+      "name": "Правовой портал области",
+      "region": "Красноуфимск",
+      "url": "https://www.pravo.gov66.ru/18938/",
+      "description": "Приказ № 962 от 09.10.2018 об изменении регламента лесничества."
+    },
+    {
+      "id": "rosles",
+      "topic": "forestry",
+      "name": "Рослесинфорг",
+      "region": "Россия",
+      "url": "https://roslesinforg.ru/page/podrobnaya-informatsiya-o-vedomstvennom-fonde-prostranstvennykh-dannykh/",
+      "description": "Фонд содержит схемы лесных страт и лесорастительного районирования.",
+      "access": "request"
+    },
+    {
+      "id": "gis-lab",
+      "topic": "forestry",
+      "name": "GIS-Lab",
+      "region": "Россия",
+      "url": "https://gis-lab.info/qa/open-lu.html",
+      "description": "Региональный справочник лесных планов и регламентов с описанием карт."
+    },
+    {
+      "id": "etomesto-spb",
+      "topic": "historical-aerial",
+      "name": "ЭтоМесто",
+      "region": "Ленинград",
+      "url": "https://etomesto.com/map-peterburg_aero-photo/",
+      "description": "Мозаика 1939–1942 годов. Размер по описанию 46 600 × 50 000 пикселей."
+    },
+    {
+      "id": "stalingrad",
+      "topic": "historical-aerial",
+      "name": "Фотокарта 1942–1943",
+      "region": "Сталинград",
+      "url": "https://stalingrad1942-1943.ru/photomap",
+      "description": "Архивные фотографии привязаны к местности с помощью аэроснимков."
+    }
+  ]
+}

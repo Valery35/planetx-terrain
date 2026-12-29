@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "topic": "historical-aerial",
+  "items": [
+    {
+      "id": "leningrad-1939-1942",
+      "source_id": "etomesto-spb",
+      "region": "Ленинград",
+      "title": "Ленинград, немецкая аэрофотосъемка 1939–1942. Превью мозаики",
+      "kind": "preview",
+      "url": "https://etomesto.com/map/base/78/full/233.jpg",
+      "media_type": "image/jpeg",
+      "verification": "signature",
+      "years": [
+        1939,
+        1942
+      ],
+      "note": "Только превью мозаики. Отдельные кадры не проверены."
+    }
+  ]
+}
