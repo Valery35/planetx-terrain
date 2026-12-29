@@ -30,6 +30,19 @@
       "url": "https://gadm.org/",
       "license_url": "https://gadm.org/license.html",
       "note": "Переход к поставщику. Разрешение на распространение не предоставлено в рамках каталога."
+    },
+    {
+      "id": "gov66-43-2018",
+      "source_id": "gov66",
+      "topic": "forestry",
+      "title": "Красноуфимское лесничество. Утверждение лесохозяйственного регламента, приказ № 43",
+      "region": "Свердловская область",
+      "kind": "regulation",
+      "document_date": "2018-01-31",
+      "access": "record",
+      "verification": "listing",
+      "url": "https://www.pravo.gov66.ru/16426/",
+      "note": "Первоначальная редакция. Не учитывает последующие изменения."
     }
   ]
 }

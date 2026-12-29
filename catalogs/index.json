@@ -27,5 +27,6 @@
       "count": 1
     }
   ],
-  "references": "references.json"
+  "references": "references.json",
+  "search": "search.json"
 }

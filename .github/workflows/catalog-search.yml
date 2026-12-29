@@ -1,0 +1,29 @@
+name: Catalog search
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'catalogs/**'
+      - 'geology/index.json'
+      - 'forestry/index.json'
+      - 'historical-aerial/index.json'
+      - 'topography/index.json'
+      - '.github/workflows/catalog-search.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            catalogs
+            geology
+            forestry
+            historical-aerial
+            topography
+      - run: python3 catalogs/search.py check
+      - run: python3 catalogs/test_search.py
